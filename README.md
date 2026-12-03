@@ -1,39 +1,41 @@
-![Header Banner](https://vercel.app)
+# Hi there, I'm Kailash Nath Katragadda 👋
+### B.Tech CSE (AI & Autonomous Systems) @ KL University | AI Engineer & Full-Stack Developer
 
-[![Typing SVG](https://demolab.com)](https://www.linkedin.com/in/kailash-nath-katragadda-1b68b5378)
-
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/kailash-nath-katragadda-1b68b5378)
-[![Email](https://shields.io)](mailto:2300030314csemdie@gmail.com)
+> 🔗 **Connect with me:** [LinkedIn](https://linkedin.com) • 📧 [2300030314csemdie@gmail.com](mailto:2300030314csemdie@gmail.com) • 🎓 **CGPA:** 9.2 / 10.0
 
 ---
 
 ### 👨‍💻 About Me
-- 🎓 **B.Tech CSE (AI & Autonomous Systems)** at **KL University** (**9.2 CGPA**)
-- 🚗 Built **Real-Time Lane Assist** using OpenCV & PID Control (**93.2% accuracy @ 24 FPS**)
-- 🍽️ Engineered **WellBite**, an AI-powered food ordering & recommendation platform
-- ☁️ Certified in **Microsoft Azure (AZ-900)** & **Salesforce AI Associate**
-- 🎯 Focused on **AI Engineering, Computer Vision, Data Analytics & Cloud**
+- 🎓 Final-year **B.Tech Computer Science & Engineering (AI & Autonomous Systems)** student at **KL University**
+- 🚗 Built a **Real-Time Lane Assist System** using Python, OpenCV & PID Control (**93.2% detection accuracy @ 24 FPS**)
+- 🍽️ Engineered **WellBite**, an AI-powered food ordering & personalized recommendation platform
+- ☁️ **Microsoft Certified: Azure Fundamentals (AZ-900)** & **Salesforce Certified AI Associate**
+- 🎯 Focused on **AI Engineering, Computer Vision, Data Analytics & Cloud Solutions**
 
 ---
 
-### 🛠️ Core Tech Stack
-![Python](https://shields.io)
-![OpenCV](https://shields.io)
-![NumPy](https://shields.io)
-![Pandas](https://shields.io)
-![SQL](https://shields.io)
-![React.js](https://shields.io)
-![JavaScript](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![MongoDB Atlas](https://shields.io)
-![Azure](https://shields.io)
-![Git](https://shields.io)
+### 🛠️ Technical Stack
+
+| Domain | Technologies & Tools |
+| :--- | :--- |
+| **Languages & Querying** | `Python` • `SQL` |
+| **AI / ML & Computer Vision** | `OpenCV` • `NumPy` • `Pandas` • `Canny Edge Detection` • `Hough Transform` • `PID Control` |
+| **Frontend & Web** | `React.js` • `JavaScript` • `HTML5` • `CSS3` • `REST APIs` |
+| **Database & Cloud** | `MongoDB Atlas` • `Microsoft Azure (AZ-900)` • `Stripe API` |
+| **Developer Tools** | `Git` • `GitHub` • `VS Code` |
 
 ---
 
-### 📊 GitHub Analytics
-![GitHub Stats](https://vercel.app)
-![Top Languages](https://vercel.app)
+### 🚀 Featured Projects
 
-![Footer Banner](https://vercel.app)
+| Project | Overview & Impact | Stack |
+| :--- | :--- | :--- |
+| **[Real-Time Lane Assist System](https://github.com)** | Real-time road lane detection, drift offset alert & PID steering control (**93.2% accuracy @ 24 FPS**) | `Python` `OpenCV` `NumPy` |
+| **[WellBite AI Food Platform](https://github.com)** | Full-stack food ordering web app with Python/Pandas meal recommendations & chatbot assistant | `Python` `Pandas` `React.js` `MongoDB Atlas` |
+
+---
+
+### 🏆 Certifications & Achievements
+- 🏅 **Microsoft Certified: Azure Fundamentals (AZ-900)**
+- 🏅 **Salesforce Certified AI Associate**
+- 💡 **Honours Through Innovation (HTI)** & **Ideathon'25** — KL University
