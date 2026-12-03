@@ -1,7 +1,7 @@
 # Hi there, I'm Kailash Nath Katragadda 👋
 ### B.Tech CSE (AI & Autonomous Systems) @ KL University | AI Engineer & Full-Stack Developer
 
-> 🔗 **Connect with me:** [LinkedIn](https://linkedin.com) • 📧 [2300030314csemdie@gmail.com](mailto:2300030314csemdie@gmail.com) • 🎓 **CGPA:** 9.2 / 10.0
+> 🔗 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/kailash-nath-katragadda-1b68b5378) • 📧 [2300030314csemdie@gmail.com](mailto:2300030314csemdie@gmail.com) • 🎓 **CGPA:** 9.2 / 10.0
 
 ---
 
