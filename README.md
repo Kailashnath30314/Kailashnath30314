@@ -2,7 +2,7 @@
   <h1>Hi there, I'm Kailash Nath Katragadda 👋</h1>
   <h3>B.Tech CSE (AI & Autonomous Systems) | AI/ML & Computer Vision Enthusiast</h3>
   <p>
-    <a href="https://linkedin.com">
+    <a href="https://www.linkedin.com/in/kailash-nath-katragadda-1b68b5378">
       <img src="https://shields.io" alt="LinkedIn"/>
     </a>
     <a href="mailto:2300030314csemdie@gmail.com">
