@@ -1,64 +1,39 @@
-<!-- Animated Wave Header Banner -->
-<img src="https://vercel.app" width="100%"/>
+![Header Banner](https://vercel.app)
 
-<!-- Animated Typing Subtitle -->
-<div align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</div>
+[![Typing SVG](https://demolab.com)](https://www.linkedin.com/in/kailash-nath-katragadda-1b68b5378)
 
-<div align="center">
-  <a href="https://linkedin.com">
-    <img src="https://shields.io"/>
-  </a>
-  <a href="mailto:2300030314csemdie@gmail.com">
-    <img src="https://shields.io"/>
-  </a>
-  <img src="https://komarev.com" alt="Profile Views" />
-</div>
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/kailash-nath-katragadda-1b68b5378)
+[![Email](https://shields.io)](mailto:2300030314csemdie@gmail.com)
 
-<br/>
+---
 
-<!-- Two-Column Portfolio Section -->
-<table>
-  <tr>
-    <td width="55%" valign="top">
-      <h3>👨‍💻 About Me</h3>
-      <ul>
-        <li>🎓 <b>B.Tech CSE (AI & Autonomous Systems)</b> at <b>KL University</b> (<b>9.2 CGPA</b>)</li>
-        <li>🚗 Built <b>Real-Time Lane Assist</b> using OpenCV & PID Control (<b>93.2% accuracy @ 24 FPS</b>)</li>
-        <li>🍽️ Engineered <b>WellBite</b>, an AI-powered food ordering & recommendation platform</li>
-        <li>☁️ Certified in <b>Microsoft Azure (AZ-900)</b> & <b>Salesforce AI Associate</b></li>
-        <li>🎯 Focused on <b>AI Engineering, Computer Vision, Data Analytics & Cloud</b></li>
-      </ul>
-    </td>
-    <td width="45%" valign="top">
-      <h3>🛠️ Core Tech Stack</h3>
-      <p>
-        <img src="https://shields.io"/>
-        <img src="https://shields.io"/>
-        <img src="https://shields.io"/>
-        <img src="https://shields.io"/>
-        <img src="https://shields.io"/>
-        <img src="https://shields.io"/>
-        <img src="https://shields.io"/>
-        <img src="https://shields.io"/>
-        <img src="https://shields.io"/>
-        <img src="https://shields.io"/>
-        <img src="https://shields.io"/>
-        <img src="https://shields.io"/>
-      </p>
-    </td>
-  </tr>
-</table>
+### 👨‍💻 About Me
+- 🎓 **B.Tech CSE (AI & Autonomous Systems)** at **KL University** (**9.2 CGPA**)
+- 🚗 Built **Real-Time Lane Assist** using OpenCV & PID Control (**93.2% accuracy @ 24 FPS**)
+- 🍽️ Engineered **WellBite**, an AI-powered food ordering & recommendation platform
+- ☁️ Certified in **Microsoft Azure (AZ-900)** & **Salesforce AI Associate**
+- 🎯 Focused on **AI Engineering, Computer Vision, Data Analytics & Cloud**
 
-<br/>
+---
 
-<!-- Live GitHub Stats & Language Cards -->
-<div align="center">
-  <h3>📊 GitHub Analytics</h3>
-  <img height="165em" src="https://vercel.app"/>
-  <img height="165em" src="https://vercel.app"/>
-</div>
+### 🛠️ Core Tech Stack
+![Python](https://shields.io)
+![OpenCV](https://shields.io)
+![NumPy](https://shields.io)
+![Pandas](https://shields.io)
+![SQL](https://shields.io)
+![React.js](https://shields.io)
+![JavaScript](https://shields.io)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![MongoDB Atlas](https://shields.io)
+![Azure](https://shields.io)
+![Git](https://shields.io)
 
-<!-- Animated Footer Wave -->
-<img src="https://vercel.app" width="100%"/>
+---
+
+### 📊 GitHub Analytics
+![GitHub Stats](https://vercel.app)
+![Top Languages](https://vercel.app)
+
+![Footer Banner](https://vercel.app)
