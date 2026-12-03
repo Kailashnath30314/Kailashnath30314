@@ -1,16 +1,35 @@
-## Hi there 👋
+<div align="center">
+  <h1>Hi there, I'm Kailash Nath Katragadda 👋</h1>
+  <h3>B.Tech CSE (AI & Autonomous Systems) | AI/ML & Computer Vision Enthusiast</h3>
+  <p>
+    <a href="https://linkedin.com">
+      <img src="https://shields.io" alt="LinkedIn"/>
+    </a>
+    <a href="mailto:2300030314csemdie@gmail.com">
+      <img src="https://shields.io" alt="Email"/>
+    </a>
+  </p>
+</div>
 
-<!--
-**Kailashnath30314/Kailashnath30314** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 👨‍💻 About Me
+- 🎓 Final-year **B.Tech CSE (AI & Autonomous Systems)** student at **KL University** (CGPA: **9.2**)
+- 🔭 Building **Computer Vision**, **Machine Learning**, and **Full-Stack AI** applications
+- ☁️ **Microsoft Certified: Azure Fundamentals (AZ-900)** & **Salesforce Certified AI Associate**
+- 💡 Passionate about real-time autonomous systems, data analytics, and intelligent web platforms
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Tools
+<p>
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</p>
